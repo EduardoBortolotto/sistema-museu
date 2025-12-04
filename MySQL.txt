@@ -1,0 +1,19 @@
+CREATE DATABASE museu;
+
+CREATE TABLE livros (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(100),
+    autor VARCHAR(100),
+    ano INT,
+    editora VARCHAR(50),
+    categoria VARCHAR(50)
+);
+
+
+CREATE TABLE historico (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    titulo VARCHAR(100),
+    tipo VARCHAR(50),
+    ano INT,
+    descricao VARCHAR(250)
+);
